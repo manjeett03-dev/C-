@@ -13,16 +13,19 @@ int main()
 
         cin >> n[i];
     }
-
+    cout << " Number ";
     for (i = 0, j = l - 1; i < l / 2; i++, j--)
     {
         if (n[i] != n[j])
         {
-            cout << n;
-           
-        } break;
-       
- cout << n ;
+            cout << "is not a palindrom---";
+            break;
+        }
+
+        else if (n[i] == n[j])
+
+            cout << "is a palindrom!!";
+        break;
     }
     return 0;
 }

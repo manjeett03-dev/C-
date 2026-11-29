@@ -12,6 +12,5 @@ int main()
 {
     int m = 18;
     int f = func(m, f);
-
     return 0;
 }

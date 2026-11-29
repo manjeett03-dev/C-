@@ -10,7 +10,6 @@ int main()
     cout << "Enter the numberseperated by gap\n";
     for (i = 0; i < l; i++)
     {
-
         cin >> n[i];
     }
     cout << " Number ";
@@ -21,7 +20,6 @@ int main()
             cout << "is not a palindrom---";
             break;
         }
-
         else if (n[i] == n[j])
 
             cout << "is a palindrom!!";

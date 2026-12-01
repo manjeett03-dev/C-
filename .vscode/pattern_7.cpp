@@ -1,27 +1,22 @@
 #include <iostream>
-#include <iomanip>
 using namespace std;
-
 int main()
 {
     int n;
-    cout << "Enter the height : ";
+    cout << "Enter height : ";
     cin >> n;
-    cout << "Height : " << n << endl
-         << endl;
-
+    cout << "Height :" << n;
     for (int i = 0; i < n; i++)
     {
-        for (int k = 0; k < n - 1 - i; k++)
+        for (int j = 0; j < n - 1 - i; j++)
         {
             cout << " ";
         }
-        for (int j = 0; j < 2 * i + 1; j++)
+        for (int k = 0; k < 2 * i + 1; k++)
         {
             cout << "*";
         }
         cout << endl;
     }
-
     return 0;
 }

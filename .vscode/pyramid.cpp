@@ -4,14 +4,16 @@ int main()
 {
     int h;
     cout << "Enter the height : ";
-    cout << "Height : " << h << endl;
     cin >> h;
-    for (int i = 0; i < h; i++)
+    cout << "Height : " << h << endl;
+
+    for (int i = 0; i <=h; i++)
     {
         for (int j = 0; j < i; j++)
         {
             cout << " * ";
         }
+        cout << endl;
     }
 
     return 0;

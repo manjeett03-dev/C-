@@ -11,7 +11,7 @@ Let's say for N = 5, the pattern should look like as below:
 
 #include <iostream>
 using namespace std;
-void pattern12(int n)
+void pattern13(int n)
 {
     int m = 1;
     for (int i = 0; i < n; i++)
@@ -31,6 +31,6 @@ int main()
     int a;
     cout << "A : ";
     cin >> a;
-    pattern12(a);
+    pattern13(a);
     return 0;
 }

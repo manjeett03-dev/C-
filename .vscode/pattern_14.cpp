@@ -2,10 +2,10 @@
 Let's say for N = 5, the pattern should look like as below:
 
 A
-AB
-ABC
-ABCD
-ABCDE
+A B
+A B C
+A B C D
+A B C D E
 
 
 

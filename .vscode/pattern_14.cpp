@@ -12,7 +12,7 @@ ABCDE
 */
 #include <iostream>
 using namespace std;
-void pattern12(int n)
+void pattern14(int n)
 {
 
     for (int i = 0; i < n; i++)
@@ -31,6 +31,6 @@ int main()
     int a;
     cout << "A : ";
     cin >> a;
-    pattern12(a);
+    pattern14(a);
     return 0;
 }

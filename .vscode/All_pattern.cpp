@@ -1,3 +1,8 @@
+/*Striver's A2Z
+  DSA Sheet
+  Pattern
+  Problems*/
+
 #include <iostream>
 using namespace std;
 void pattern1(int n)
@@ -277,15 +282,114 @@ void pattern18(int n)
         cout << endl;
     }
 }
-void pattern19(int n){
+void pattern19(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "*";
+        }
+        for (int j = 0; j < 2 * i; j++)
+        {
+            cout << " ";
+        }
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "*";
+        }
+        cout << endl;
+    }
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "*";
+        }
+        for (int j = 0; j < 2 * (n - i - 1); j++)
+        {
+            cout << " ";
+        }
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "*";
+        }
+        cout << endl;
+    }
+}
+void pattern20(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "*";
+        }
+        for (int j = 0; j < 2 * (n - i - 1); j++)
+        {
+            cout << " ";
+        }
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "*";
+        }
+        cout << endl;
+    }
+    int s = n - 1;
+    for (int i = 0; i < s; i++)
+    {
+        for (int j = 0; j < s - i; j++)
+        {
+            cout << "*";
+        }
+        for (int j = 0; j < 2 * (i + 1); j++)
+        {
+            cout << " ";
+        }
+        for (int j = 0; j < s - i; j++)
+        {
+            cout << "*";
+        }
+        cout << endl;
+    }
+}
+void pattern21(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if (i == 0 || i == n - 1 || j == 0 || j == n - 1)
+            {
+                cout << " * ";
+            }
+            else
+            {
+                cout << "   ";
+            }
+        }
+        cout << endl;
+    }
+}
+void pattern22(int n)
+{
+    for (int i = 0; i < 2 * n - 1; i++)
+    {
 
-
+        for (int j = 0; j < 2 * n - 1; j++)
+        {
+            int top = i, bottom = (2 * n - 2) - i, left = j, right = (2 * n - 2) - j;
+            cout << n - min(min(top, bottom), min(left, right)) << " ";
+        }
+        cout << endl;
+    }
 }
 int main()
 {
     int a;
     cout << "A : ";
     cin >> a;
-    pattern19(a);
+    // update the function based on need:
+    pattern22(a);
     return 0;
 }
